@@ -1,0 +1,23 @@
+{
+  "name": "lab_-expanding-a-restful-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.mjs",
+    "dev": "nodemon server.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aminalo/Lab_-Expanding-a-RESTful-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Aminalo/Lab_-Expanding-a-RESTful-API/issues"
+  },
+  "homepage": "https://github.com/Aminalo/Lab_-Expanding-a-RESTful-API#readme"
+}
